@@ -31,7 +31,7 @@ I am pursuing a Bachelor of Computer Applications (BCA), along with data science
 | **VS Code** | Writing and editing code |
 | **Jupyter Notebook** | Running Python and exploring data |
 | **Git Bash** | Running Git commands |
-| **GitHub** | Storing and sharing projects |
+| **GitHub** | Storing and sharing projects |                      
 
 ## Education and Training
 
