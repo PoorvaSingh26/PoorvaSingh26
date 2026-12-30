@@ -2,7 +2,7 @@
 
 <h3 align="center">Aspiring Data Analyst</h3>
 
-<p align="center">BCA Student at St. Wilfred College &nbsp;|&nbsp; Data Science Trainee</p>
+<p align="center">&nbsp; Data Science Trainee</p>
 
 <p align="center">
   <a href="www.linkedin.com/in/poorva-singhh">LinkedIn</a>;
