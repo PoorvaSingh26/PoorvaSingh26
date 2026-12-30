@@ -5,7 +5,7 @@
 <p align="center">BCA Student at St. Wilfred College &nbsp;|&nbsp; Data Science Trainee</p>
 
 <p align="center">
-  <a href="www.linkedin.com/in/poorva-singhh"LinkedIn</a> &nbsp;|&nbsp;
+  <a href="www.linkedin.com/in/poorva-singhh">LinkedIn</a>;
   <a href="spoorvaaa@gmail.com">Email</a>
 </p>
 
