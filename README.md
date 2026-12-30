@@ -1,19 +1,19 @@
-<h1 align="center">[Your Name]</h1>
+<h1 align="center">Poorva Singh Rawat</h1>
 
 <h3 align="center">Aspiring Data Analyst</h3>
 
 <p align="center">BCA Student at St. Wilfred College &nbsp;|&nbsp; Data Science Trainee</p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN">LinkedIn</a> &nbsp;|&nbsp;
-  <a href="mailto:YOUR-EMAIL@example.com">Email</a>
+  <a href="www.linkedin.com/in/poorva-singhh"LinkedIn</a> &nbsp;|&nbsp;
+  <a href="spoorvaaa@gmail.com">Email</a>
 </p>
 
 ---
 
 ## About Me
 
-I am pursuing a Bachelor of Computer Applications (BCA) at St. Wilfred College, along with data science training to strengthen my technical skills. My goal is to build a career as a data analyst, turning raw data into clear insights that support better decisions.
+I am pursuing a Bachelor of Computer Applications (BCA), along with data science training to strengthen my technical skills. My goal is to build a career as a data analyst, turning raw data into clear insights that support better decisions.
 
 ## Skills
 
@@ -47,16 +47,5 @@ Technical skill development · Pursuing
 - Using Advanced Excel for analysis and reporting
 - Managing and sharing my work with Git and GitHub
 
-<!--
-Remove these comment marks when you have a project to show.
-
-## Projects
-
-| Project | Description | Tools |
-|:--|:--|:--|
-| [Project name](repository-link) | The question you answered and what you found | Python, Excel |
--->
-
----
 
 <p align="center"><i>Open to learning and collaboration. Thank you for visiting my profile.</i></p>
